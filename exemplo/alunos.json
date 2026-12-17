@@ -1,0 +1,46 @@
+{
+  "learners": [
+    {
+      "name": "Ana Souza",
+      "course": "Workplace Safety",
+      "progress": 100,
+      "due_days": 10,
+      "enrolled": true
+    },
+    {
+      "name": "Bruno Lima",
+      "course": "Data Privacy",
+      "progress": 45,
+      "due_days": 2,
+      "enrolled": true
+    },
+    {
+      "name": "Carla Mendes",
+      "course": "Spreadsheets",
+      "progress": 0,
+      "due_days": 14,
+      "enrolled": false
+    },
+    {
+      "name": "Diego Prado",
+      "course": "Secure Coding",
+      "progress": 100,
+      "due_days": 5,
+      "enrolled": true
+    },
+    {
+      "name": "Elisa Rocha",
+      "course": "Customer Care",
+      "progress": 80,
+      "due_days": 1,
+      "enrolled": true
+    },
+    {
+      "name": "Fabio Nunes",
+      "course": "Project Planning",
+      "progress": 20,
+      "due_days": 21,
+      "enrolled": true
+    }
+  ]
+}
